@@ -50,12 +50,12 @@ proptest = "=1.5.0"
 tempfile = "=3.14.0"
 
 [dependencies]
-# Outlines come from skrifa 0.39. MATH is parsed in src/font/math.rs.
-# Do not enable the `libm` feature. epaint 0.36 brings its own skrifa.
-skrifa = "=0.39.0"
-tiny-skia = { version = "0.11", optional = true }
-egui = { version = "=0.36.2", optional = true }
-epaint = { version = "=0.36.2", optional = true }
+# Outlines come from skrifa 0.50, which is the version that resvg 0.51 and the dedtext fork of epaint 0.38 link.
+# The MATH table is parsed in src/font/math.rs.
+skrifa = "0.50.0"
+tiny-skia = { version = "0.12", optional = true }
+egui = { version = "0.38.1", optional = true }
+epaint = { version = "0.38.1", optional = true }
 
 [[bench]]
 name = "layout"

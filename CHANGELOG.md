@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] — dedtext fork
+
+### Changed
+
+- `skrifa` 0.50 replaces 0.39, `tiny-skia` 0.12 replaces 0.11, and the `egui`
+  feature builds on egui 0.38. These are the versions that resvg 0.51 and the
+  dedtext fork of epaint 0.38 link, so an application links one copy of each.
+- The PNG golds have new hashes because png 0.18 compresses the same pixels
+  to different bytes. The pixels of every gold are unchanged.
+
 ## [3.0.3] — 2026-11-09
 
 ### Added
